@@ -1,4 +1,6 @@
 <!doctype html>
+<!-- NOTAM Decoder · © 2026 Daniel Aldo Pratama (github.com/rocketflash-net). All rights reserved.
+     Source is visible for review only. Copying, re-hosting or redistributing this code without written permission is prohibited. See LICENSE. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -132,10 +134,12 @@ footer{color:var(--muted);font-size:12px;border-top:1px solid var(--line);paddin
 
   <footer>
     <span data-i18n="disclaimer">Learning and cross-checking tool. Q-code meanings follow ICAO Doc 8126 / FAA Appendix B; always brief from your official source.</span>
-    <span>Built by <a href="https://rocketflash-net.github.io/pilot/">Daniel Aldo Pratama</a> · <a href="https://github.com/rocketflash-net/NOTAM-Decoder">Source</a></span>
+    <span>© 2026 <a href="https://rocketflash-net.github.io/pilot/">Daniel Aldo Pratama</a>. All rights reserved. · <a href="https://github.com/rocketflash-net/NOTAM-Decoder">Source</a> · <a href="https://github.com/rocketflash-net/NOTAM-Decoder/blob/main/LICENSE">License</a></span>
   </footer>
 </div>
 
+<style id="own-style">.own-foot{max-width:1320px;margin:18px auto 0;padding-top:12px;border-top:1px solid var(--line,#29313a);color:var(--muted,#8a949e);font:12px/1.5 var(--font,system-ui,sans-serif);display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between}.own-foot a{color:var(--cyan,#3fd7ef)}.own-banner{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483647;background:#ffb627;color:#111;border-radius:10px;padding:10px 14px;font:600 13px/1.45 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.45);text-align:center}.own-banner a{color:#111;text-decoration:underline}@media print{.own-banner{display:none}}</style>
+<script id="own-guard">(function(){var h=location.hostname,ok=["rocketflash-net.github.io","rocketflash.space","localhost","127.0.0.1",""];if(ok.some(function(d){return h===d||(d&&h.slice(-d.length-1)==="."+d)}))return;function show(){var b=document.createElement("div");b.className="own-banner";b.setAttribute("role","alert");b.innerHTML='Unauthorised copy. The original NOTAM Decoder is made by Daniel Aldo Pratama: <a href="https://rocketflash-net.github.io/NOTAM-Decoder/" rel="noopener">rocketflash-net.github.io/NOTAM-Decoder/</a>';document.body.appendChild(b);}if(document.body)show();else document.addEventListener("DOMContentLoaded",show);})();</script>
 <script>
 "use strict";
 // ---------- Q-code tables (ICAO Doc 8126; FAA Order JO 7930.2 Appendix B) ----------

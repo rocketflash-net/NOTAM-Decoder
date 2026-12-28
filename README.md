@@ -17,6 +17,10 @@ Everything runs in the browser. Nothing is sent anywhere.
 
 This is a learning and cross-checking tool. Always brief from your official AIS source.
 
+## License
+
+© 2026 Daniel Aldo Pratama. All rights reserved. The source is public for review only; copying, re-hosting or redistributing it without written permission is not allowed. See [LICENSE](LICENSE).
+
 ---
 
 Built by [Daniel Aldo Pratama](https://rocketflash-net.github.io/pilot/), commercial pilot and backend engineer.
